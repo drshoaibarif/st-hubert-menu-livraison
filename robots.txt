@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://st-hubert-menu-livraison.vercel.app/sitemap.xml
